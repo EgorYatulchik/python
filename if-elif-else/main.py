@@ -72,6 +72,6 @@ if x > y and x > z :
 elif y > x and y > z:
    print("Число більше", 2)
 elif z > x and z > y:
-   print("Найменше число", 1)
+    print("Найменше число", 1)
 else :
-   print("Є одинакові числа")
+  print("Є одинакові числа")
