@@ -164,8 +164,8 @@ def enclose_scope() -> None:
 #     return result
 
 
-def calc(*args) -> int:
-    return sum(args)
+# def calc(*args) -> int:
+#     return sum(args)
 
 
 # result = calc(2, 4, 7, 8, 1, 1, 2, 5)
@@ -195,13 +195,13 @@ numbers = [2, 4, 7, 8, 1, 1, 2, 5]
 # 2^2 + 3^2 + 6^2
 
 
-def sum_square_number(numbers: list[int]) -> int:
-    result = 0
-    for number in numbers:
-        if str(number).isdigit():
-            result += number * number
+# def sum_square_number(numbers: list[int]) -> int:
+#     result = 0
+#     for number in numbers:
+#         if str(number).isdigit():
+#             result += number * number
 
-    return result
+#     return result
 
 
 # result = sum_square_number([1, 5, 9, "Hello", "p", bool, None, 8, "bye"])
@@ -210,20 +210,20 @@ def sum_square_number(numbers: list[int]) -> int:
 
 # Написати функцію, яка приймає рядок та повертає його обернений в зворотному порядку.
 
-def reverse_text(text: str) -> str:
-    return text[::-1]
+# def reverse_text(text: str) -> str:
+#     return text[::-1]
 
 
 # Написати функцію, яка приймає число та повертає його факторіал.
 # 6! = 6 * 5 * 4 * 3 * 2 * 1
 
-def factorial(n: int) -> int:
-    result = 1
-    while n > 1:
-        result *= n
-        n -= 1
+# def factorial(n: int) -> int:
+#     result = 1
+#     while n > 1:
+#         result *= n
+#         n -= 1
 
-    return result
+#     return result
 
 
 # result =  factorial(1000)
@@ -231,3 +231,10 @@ def factorial(n: int) -> int:
 
 # Написати функцію, яка приймає рядок та повертає True,
 # якщо цей рядок є паліндромом, та False у протилежному випадку.
+
+
+def booking(surname, quantity=2):
+    print(f"Клієнт {surname} забронював столик на {quantity} особи.")
+
+booking("Іваненко")
+booking("Петренко", 4)
